@@ -65,4 +65,4 @@ for (user, ip), count in failed_by_user_ip.items():
 
 for ip, users in users_by_ip.items():
     if len(users) >= 3:
-        print("ALERT:IP", ip, "targeted users:", users)        
+        print("ALERT:IP", ip, "targeted users:", users)
